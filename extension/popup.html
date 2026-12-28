@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<style>
+body { width:300px; font:14px system-ui,sans-serif; padding:6px; }
+label { display:block; margin:8px 0; font-weight:600; }
+input { display:block; width:100%; box-sizing:border-box; padding:6px; margin-top:3px; }
+button { padding:7px 12px; }
+</style>
+</head>
+<body>
+<form id="form">
+  <label>Base URL <input id="baseUrl" type="url" required placeholder="http://localhost:11434/v1"></label>
+  <label>Model name <input id="model" required></label>
+  <label>API key (if your model needs one) <input id="apiKey" type="password"></label>
+  <button>Save</button>
+  <p id="status"></p>
+</form>
+<script src="popup.js"></script>
+</body>
+</html>

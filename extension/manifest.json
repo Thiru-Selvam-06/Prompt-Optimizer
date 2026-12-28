@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "My Prompt Optimizer",
+  "description": "Turn rough prompts into structured prompts using your own model.",
+  "version": "1.0",
+  "action": { "default_popup": "popup.html" },
+  "background": { "service_worker": "background.js" },
+  "content_scripts": [
+    { "matches": ["https://chatgpt.com/*", "https://claude.ai/*"], "js": ["content.js"] }
+  ],
+  "permissions": ["storage"],
+  "optional_host_permissions": ["https://*/*", "http://localhost/*", "http://127.0.0.1/*"]
+}
